@@ -8,4 +8,4 @@ Those Programs include
 - [Geode CLI](https://github.com/geode-sdk/cli/releases/download/v3.7.0/geode-cli-v3.7.0-win.zip)
 - [Visual Studio 2022 Build Tools](https://visualstudio.microsoft.com/downloads/)
 - [CMake](https://cmake.org/download/)
-- The VSCode extension
+- [The VSCode extension](https://github.com/lucas-games/Lucas-and-Caleb-collab-mod/wiki/Install-VSCode-extension)
